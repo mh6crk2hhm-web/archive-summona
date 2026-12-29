@@ -1,41 +1,36 @@
-50 queries; kept so far: s 35, p 736, e 193, x 0, f 4, o 816
-100 queries; kept so far: s 378, p 1477, e 576, x 224, f 277, o 1788
-kind s: 378 new this run, 32409 in total
-kind p: 1547 new this run, 80000 in total
-kind e: 655 new this run, 42146 in total
-kind x: 228 new this run, 54024 in total
-kind f: 288 new this run, 12907 in total
-kind o: 2274 new this run, 80000 in total
-  www.ikea.com                           10 queries, kept   1250
-  www3.pictures.zimbio.com               11 queries, kept    602
-  www1.pictures.zimbio.com                7 queries, kept    490
-  www4.pictures.zimbio.com                5 queries, kept    480
-  images.apple.com                        4 queries, kept    464
-  media.gettyimages.com (product)         5 queries, kept    370
-  ecx.images-amazon.com                   3 queries, kept    250
-  www.style.com                           4 queries, kept    250
-  celebmafia.com                          7 queries, kept    244
-  image.shutterstock.com                  2 queries, kept    242
-  hollywoodlife.com                       5 queries, kept    237
-  fc01.deviantart.net                     1 queries, kept    224
-  media.gettyimages.com                   4 queries, kept    216
-  www.hawtcelebs.com                      7 queries, kept     40
-  images-na.ssl-images-amazon.com         7 queries, kept      6
-  fc06.deviantart.net                     2 queries, kept      2
-  fc03.deviantart.net                     1 queries, kept      2
-  www.celebzz.com                         2 queries, kept      1
-  www.gotceleb.com                        2 queries, kept      0
-  media.style.com                         4 queries, kept      0
-  media.gettyimages.com (fashion)        10 queries, kept      0
-  i.ebayimg.com                           6 queries, kept      0
-  image.shutterstock.com (product)        3 queries, kept      0
-  www2.pictures.zimbio.com                3 queries, kept      0
-  www.firstview.com                       4 queries, kept      0
-  www.celebslam.com                       1 queries, kept      0
-  m.media-amazon.com                      5 queries, kept      0
-  www.hollywoodtuna.com                   2 queries, kept      0
-  fc04.deviantart.net                     1 queries, kept      0
-  www.celebitchy.com                      1 queries, kept      0
-  justjaredjr.buzznet.com                 1 queries, kept      0
+50 queries; kept so far: s 503, p 327, e 67, x 230, f 707, o 377
+kind s: 1196 new this run, 32409 in total
+kind p: 473 new this run, 80000 in total
+kind e: 158 new this run, 42206 in total
+kind x: 452 new this run, 54024 in total
+kind f: 1481 new this run, 12909 in total
+kind o: 889 new this run, 80000 in total
+  www.style.com                           7 queries, kept    934
+  image.shutterstock.com                  4 queries, kept    654
+  media.gettyimages.com                   5 queries, kept    606
+  www.firstview.com                       4 queries, kept    500
+  i.ebayimg.com                           3 queries, kept    500
+  www1.pictures.zimbio.com                7 queries, kept    230
+  fc08.deviantart.net                     4 queries, kept    230
+  fc06.deviantart.net                     1 queries, kept    222
+  image.shutterstock.com (product)        3 queries, kept    209
+  images.apple.com                        5 queries, kept    177
+  celebmafia.com                          4 queries, kept    124
+  www3.pictures.zimbio.com                2 queries, kept    117
+  www4.pictures.zimbio.com                2 queries, kept     92
+  media.gettyimages.com (fashion)         6 queries, kept     44
+  www.celebzz.com                         4 queries, kept     10
+  media.style.com                         8 queries, kept      0
+  www.hawtcelebs.com                      2 queries, kept      0
+  images-na.ssl-images-amazon.com         5 queries, kept      0
+  www.popsugar.com                        1 queries, kept      0
+  m.media-amazon.com                      3 queries, kept      0
+  www2.pictures.zimbio.com                2 queries, kept      0
   fc07.deviantart.net                     1 queries, kept      0
-  fc08.deviantart.net                     1 queries, kept      0
+  pagesix.com                             1 queries, kept      0
+  www.ikea.com                            2 queries, kept      0
+  cdn.justjared.com                       1 queries, kept      0
+  fc09.deviantart.net                     1 queries, kept      0
+  hollywoodlife.com                       2 queries, kept      0
+  www.celebslam.com                       1 queries, kept      0
+  www.celebuzz.com                        1 queries, kept      0
